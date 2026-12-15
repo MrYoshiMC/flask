@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create user</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+    <!-- defer: scriptet kjøres når HTML-en er ferdig lastet -->
+    <script src="{{ url_for('static', filename='js/validate.js') }}" defer></script>
+</head>
+<body>
+    <!-- Skjema for ny bruker: sendes til addrec() i app.py -->
+    <form action="{{ url_for('addrec') }}" method="POST">
+        <h1>Create user</h1>
+        <label for="un">User:</label>
+        <input type="text" id="un" name="un"><br>
+        <label for="pwd">Pwd:</label>
+        <input type="password" id="pwd" name="pwd"><br>
+        <!-- Feilmelding fra validate.js vises her -->
+        <p id="error"></p>
+        <input type="submit" value="Create">
+    </form>
+
+    <p><a href="{{ url_for('index') }}">Back to login</a></p>
+</body>
+</html>

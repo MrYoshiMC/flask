@@ -1,0 +1,29 @@
+/* Felles stil for alle sidene */
+body {
+    background-color: cyan;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+/* Lik bredde på ledetekstene, slik at feltene står rett under hverandre */
+label {
+    display: inline-block;
+    width: 45px;
+    text-align: right;
+}
+
+/* Feilmelding fra validate.js */
+#error {
+    color: darkred;
+}
+
+/* Brukerlisten: sentrert tabell med rammer */
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px 20px;
+}
